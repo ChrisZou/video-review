@@ -31,3 +31,7 @@ pnpm dev
 - 为上传和时长更新函数启用身份验证，校验调用者对目标视频的权限，并限制管理员权限的使用范围。
 
 若已有部署，应在该环境核对实际生效的策略。
+
+## 许可证
+
+[MIT License](./LICENSE) © 2026 Video Review Contributors
